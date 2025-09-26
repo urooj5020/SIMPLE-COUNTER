@@ -31,7 +31,7 @@ h2{
     display: flex;
     
 }
-#input{
+span{
     height: 100%;
     width: 100%;
     display: flex;
@@ -39,7 +39,6 @@ h2{
     align-items: center;
     border: none;
     border: 5px solid black;
-    padding-left: 20px;
     font-size: 30px;
     border-radius: 10px;
 }

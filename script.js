@@ -2,6 +2,8 @@
 console.log("hehehee.....")
 
 let input = document.getElementById("input")
+let para = document.getElementById("para")
+
 
 let btnone = document.getElementById("increment")
 
@@ -9,17 +11,17 @@ let btntwo = document.getElementById("decrement")
 
 btnone.addEventListener("click", (e) => {
     e.preventDefault()
-    if (isNaN(input.value)) {
+    if (isNaN(para.innerText)) {
         alert("only numbers are allowed")
-        input.value = ""
+        para.innerText = ""
     }
-    if (input.value < 1) {
-        input.value = 1;
+    if (para.innerText < 1) {
+        para.innerText = 1;
     } else {
         const sum = () => {
-            let newval = Number(input.value) + 1
+            let newval = Number(para.innerText) + 1
             console.log(newval)
-            input.value = newval
+            para.innerText = newval
         }
         sum()
     }
@@ -30,17 +32,17 @@ btnone.addEventListener("click", (e) => {
 
 btntwo.addEventListener("click", (e) => {
     e.preventDefault()
-    if (isNaN(input.value)) {
+    if (isNaN(para.innerText)) {
         alert("only numbers are allowed")
-        input.value = ""
+        para.innerText = ""
     }
-    if (input.value < 1) {
-        input.value = 1;
+    if (para.innerText < 1) {
+        para.innerText = 0;
     } else {
         const minus = () => {
-            let newval = Number(input.value) - 1
+            let newval = Number(para.innerText) - 1
             console.log(newval)
-            input.value = newval
+            para.innerText = newval
         }
         minus()
     }
